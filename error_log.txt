@@ -1,0 +1,17 @@
+Stream has ended unexpectedly
+Traceback (most recent call last):
+  File "D:\django\mani\new_project\new_App\views.py", line 33, in upload_pdf
+    reader = PdfReader(file)
+             ^^^^^^^^^^^^^^^
+  File "D:\django\mani\my_env\Lib\site-packages\pypdf\_reader.py", line 144, in __init__
+    self._initialize_stream(stream)
+  File "D:\django\mani\my_env\Lib\site-packages\pypdf\_reader.py", line 166, in _initialize_stream
+    self.read(stream)
+  File "D:\django\mani\my_env\Lib\site-packages\pypdf\_reader.py", line 607, in read
+    self._find_eof_marker(stream)
+  File "D:\django\mani\my_env\Lib\site-packages\pypdf\_reader.py", line 713, in _find_eof_marker
+    line = read_previous_line(stream)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\django\mani\my_env\Lib\site-packages\pypdf\_utils.py", line 316, in read_previous_line
+    raise PdfStreamError(STREAM_TRUNCATED_PREMATURELY)
+pypdf.errors.PdfStreamError: Stream has ended unexpectedly
